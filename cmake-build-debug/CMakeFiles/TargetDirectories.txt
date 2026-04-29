@@ -1,0 +1,3 @@
+C:/Users/contr/CLionProjects/LAB 2/cmake-build-debug/CMakeFiles/LAB_2.dir
+C:/Users/contr/CLionProjects/LAB 2/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/contr/CLionProjects/LAB 2/cmake-build-debug/CMakeFiles/rebuild_cache.dir
